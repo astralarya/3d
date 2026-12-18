@@ -4,7 +4,7 @@ description: 'Use this skill whenever writing or editing code that uses PixiJS 3
 license: MIT
 ---
 
-PixiJS 3D (`@pixi/3d`) is the fastest 3D renderer for the web, built on PixiJS. A `View3D` is a display object on the Pixi stage that renders a 3D scene into its rectangle, and 2D sprites, text and UI share the canvas with it. The scene hangs from `view.root`, the view owns its `camera`, lights are nodes in the scene, and the Pixi application ticker is the frame loop.
+PixiJS 3D (`@pixi/3d`) is the fastest 3D engine for the web, built for games and apps, and it runs inside a PixiJS application. A `View3D` is a display object on the Pixi stage that renders a 3D scene into its rectangle, and 2D sprites, text and UI share the canvas with it. The scene hangs from `view.root`, the view owns its `camera`, lights are nodes in the scene, and the Pixi application ticker is the frame loop.
 
 This file gives you the mental model, a complete starting app, and the conventions that catch people. The `references/` folder has one complete, runnable recipe per job; open the one you need.
 
